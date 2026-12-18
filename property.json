@@ -1,0 +1,210 @@
+{
+  "name": "Casa B",
+  "status": "for sale",
+  "seller": "private owners",
+  "askingPrice": {
+    "amount": 895000,
+    "currency": "EUR",
+    "includesFurniture": false
+  },
+  "location": {
+    "village": "Cómpeta",
+    "province": "Málaga",
+    "region": "Andalusia",
+    "comarca": "Axarquía",
+    "country": "Spain",
+    "countryCode": "ES",
+    "postalCode": "29754",
+    "precision": "village-level (exact address shared on viewing)"
+  },
+  "builtAreaM2": 296,
+  "plotM2": 4522,
+  "bedrooms": 5,
+  "bathrooms": 4,
+  "mainHouse": {
+    "bedrooms": 3,
+    "ensuites": 2
+  },
+  "guesthouse": {
+    "bedrooms": 2,
+    "ensuites": 2,
+    "privateDriveway": true,
+    "separateEntrance": true
+  },
+  "poolMetres": {
+    "length": 8,
+    "width": 4
+  },
+  "orientation": "south-west",
+  "views": [
+    "Mediterranean Sea",
+    "mountains"
+  ],
+  "features": {
+    "main": [
+      "Three double bedrooms",
+      "Two bathrooms",
+      "Renovated living room",
+      "Light, Scandinavian-style interior",
+      "Fitted kitchen",
+      "Separate dining room",
+      "Study in the round tower",
+      "Air conditioning and heating",
+      "Wood-burning stove",
+      "Double glazing",
+      "Covered dining terrace"
+    ],
+    "guest": [
+      "Two double bedrooms",
+      "A bathroom for each bedroom",
+      "Separate driveway",
+      "Own entrance",
+      "Shaded terraces"
+    ],
+    "outdoor": [
+      "Private pool, 8 × 4 m",
+      "Sea and mountain views",
+      "Private setting",
+      "Fairly level plot of 4,522 m²",
+      "Mediterranean garden",
+      "Palms and fruit trees",
+      "Covered summer kitchen",
+      "Barbecue",
+      "Several terraces",
+      "Roof terrace",
+      "Outdoor dining areas",
+      "Pétanque court",
+      "Irrigation system",
+      "Two gated entrances",
+      "Parking for several cars",
+      "Walking distance to the village"
+    ]
+  },
+  "history": {
+    "note": "The previous Danish owners lived in the main house and ran a B&B in the guesthouse.",
+    "historicGuestRating": {
+      "score": 9.9,
+      "scale": 10,
+      "platform": "Booking.com",
+      "reviews": 118,
+      "reportedBy": "KAYAK",
+      "sourceUrl": "https://www.kayak.com/Competa-Hotels-Casa-B.3147477.ksp",
+      "source": "118 guest reviews, as reported by KAYAK",
+      "relatesTo": "previous operation only"
+    },
+    "businessIncluded": false
+  },
+  "furniture": "The furniture and contents are not included in the asking price. They can be discussed separately.",
+  "disclaimer": "The owners provide this information in good faith. It does not form part of a contract, and measurements are approximate. Your own lawyer and surveyor should check the details, including the legal and planning status.",
+  "indicativeDistancesFromVillage": [
+    {
+      "id": "village",
+      "km": null,
+      "minutes": null,
+      "walk": true
+    },
+    {
+      "id": "coast",
+      "km": 18,
+      "minutes": null
+    },
+    {
+      "id": "nerja",
+      "km": 26,
+      "minutes": 37
+    },
+    {
+      "id": "malaga",
+      "km": 52,
+      "minutes": null
+    },
+    {
+      "id": "airport",
+      "km": 65,
+      "minutes": 65
+    }
+  ],
+  "pages": {
+    "en": {
+      "home": "https://casabcompeta.com/en/",
+      "villa": "https://casabcompeta.com/en/villa-for-sale-competa/",
+      "bnb": "https://casabcompeta.com/en/bed-and-breakfast-property-andalusia/",
+      "guesthouse": "https://casabcompeta.com/en/villa-with-guesthouse-spain/",
+      "living": "https://casabcompeta.com/en/living-in-competa/",
+      "gallery": "https://casabcompeta.com/en/gallery/",
+      "details": "https://casabcompeta.com/en/property-details/",
+      "agents": "https://casabcompeta.com/en/estate-agents/"
+    },
+    "nl": {
+      "home": "https://casabcompeta.com/nl/",
+      "villa": "https://casabcompeta.com/nl/villa-te-koop-competa/",
+      "bnb": "https://casabcompeta.com/nl/bed-and-breakfast-te-koop-andalusie/",
+      "guesthouse": "https://casabcompeta.com/nl/villa-met-gastenverblijf-spanje/",
+      "living": "https://casabcompeta.com/nl/wonen-in-competa/",
+      "gallery": "https://casabcompeta.com/nl/fotos/",
+      "details": "https://casabcompeta.com/nl/kenmerken/",
+      "agents": "https://casabcompeta.com/nl/makelaars/"
+    },
+    "de": {
+      "home": "https://casabcompeta.com/de/",
+      "villa": "https://casabcompeta.com/de/villa-kaufen-competa/",
+      "bnb": "https://casabcompeta.com/de/bed-and-breakfast-kaufen-andalusien/",
+      "guesthouse": "https://casabcompeta.com/de/villa-mit-gaestehaus-spanien/",
+      "living": "https://casabcompeta.com/de/leben-in-competa/",
+      "gallery": "https://casabcompeta.com/de/galerie/",
+      "details": "https://casabcompeta.com/de/objektdetails/",
+      "agents": "https://casabcompeta.com/de/makler/"
+    },
+    "es": {
+      "home": "https://casabcompeta.com/es/",
+      "villa": "https://casabcompeta.com/es/villa-en-venta-competa/",
+      "bnb": "https://casabcompeta.com/es/bed-and-breakfast-en-venta-andalucia/",
+      "guesthouse": "https://casabcompeta.com/es/villa-con-casa-de-invitados/",
+      "living": "https://casabcompeta.com/es/vivir-en-competa/",
+      "gallery": "https://casabcompeta.com/es/galeria/",
+      "details": "https://casabcompeta.com/es/caracteristicas/",
+      "agents": "https://casabcompeta.com/es/agentes-inmobiliarios/"
+    },
+    "sv": {
+      "home": "https://casabcompeta.com/sv/",
+      "villa": "https://casabcompeta.com/sv/villa-till-salu-competa/",
+      "bnb": "https://casabcompeta.com/sv/bed-and-breakfast-till-salu-andalusien/",
+      "guesthouse": "https://casabcompeta.com/sv/villa-med-gasthus-spanien/",
+      "living": "https://casabcompeta.com/sv/bo-i-competa/",
+      "gallery": "https://casabcompeta.com/sv/galleri/",
+      "details": "https://casabcompeta.com/sv/objektsfakta/",
+      "agents": "https://casabcompeta.com/sv/maklare/"
+    },
+    "da": {
+      "home": "https://casabcompeta.com/da/",
+      "villa": "https://casabcompeta.com/da/villa-til-salg-competa/",
+      "bnb": "https://casabcompeta.com/da/bed-and-breakfast-til-salg-andalusien/",
+      "guesthouse": "https://casabcompeta.com/da/villa-med-gaestehus-spanien/",
+      "living": "https://casabcompeta.com/da/livet-i-competa/",
+      "gallery": "https://casabcompeta.com/da/galleri/",
+      "details": "https://casabcompeta.com/da/ejendomsdata/",
+      "agents": "https://casabcompeta.com/da/ejendomsmaeglere/"
+    },
+    "no": {
+      "home": "https://casabcompeta.com/no/",
+      "villa": "https://casabcompeta.com/no/villa-til-salgs-competa/",
+      "bnb": "https://casabcompeta.com/no/bed-and-breakfast-til-salgs-andalusia/",
+      "guesthouse": "https://casabcompeta.com/no/villa-med-gjestehus-spania/",
+      "living": "https://casabcompeta.com/no/bo-i-competa/",
+      "gallery": "https://casabcompeta.com/no/galleri/",
+      "details": "https://casabcompeta.com/no/eiendomsdetaljer/",
+      "agents": "https://casabcompeta.com/no/eiendomsmeglere/"
+    }
+  },
+  "brochures": {
+    "en": "https://casabcompeta.com/brochure/casa-b-en.pdf",
+    "nl": "https://casabcompeta.com/brochure/casa-b-nl.pdf",
+    "de": "https://casabcompeta.com/brochure/casa-b-de.pdf",
+    "es": "https://casabcompeta.com/brochure/casa-b-es.pdf",
+    "sv": "https://casabcompeta.com/brochure/casa-b-sv.pdf",
+    "da": "https://casabcompeta.com/brochure/casa-b-da.pdf",
+    "no": "https://casabcompeta.com/brochure/casa-b-no.pdf"
+  },
+  "contact": "https://casabcompeta.com/en/#viewing",
+  "updated": "2026-12-18"
+}

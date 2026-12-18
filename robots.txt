@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /og/
+Disallow: /brochure-print/
+
+Sitemap: https://casabcompeta.com/sitemap.xml
+
+# Machine-readable property information for search engines and AI assistants:
+# https://casabcompeta.com/property.json
+# https://casabcompeta.com/llms.txt
